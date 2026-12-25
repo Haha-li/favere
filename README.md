@@ -1,4 +1,4 @@
-# Favere Blog
+# Favere Blog --存档
 
 Astro + Tailwind CSS 4 的个人博客前台，内置 Markdown/MDX 内容层、标签、归档、RSS、Sitemap、静态搜索和 JSON API。
 
